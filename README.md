@@ -3,7 +3,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=3,14,22,25&height=200&section=header&text=ibra-kdbra&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=38" width="100%" alt="ibra-kdbra" />
 </p>
 
-<h1 align="center">👋 Hey, I’m <a href="https://portfolio.ibrakdbra.me/">Farouq</a></h1>
+<h1 align="center">👋 Hey, I’m Farouq</h1>
 <h3 align="center">Software &amp; AI Engineer</h3>
 
 <!-- Typing Tagline -->
