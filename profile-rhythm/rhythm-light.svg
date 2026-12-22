@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="352" viewBox="0 0 840 352" role="img" aria-labelledby="title desc">
 <title id="title">Contribution rhythm</title>
-<desc id="desc">27,757 contributions in total. Current streak 1300 days; longest streak 1300 days (Jun 1, 2023 – Dec 21, 2026); best day 744 on Nov 30, 2026. Contributions by month, Dec 2025 – Nov 2026: Dec 444, Jan 451, Feb 783, Mar 490, Apr 334, May 606, Jun 988, Jul 556, Aug 1,813, Sep 1,799, Oct 3,552, Nov 4,139. Daily average by weekday: Mon 66, Tue 31, Wed 32, Thu 37, Fri 54, Sat 38, Sun 47.</desc>
+<desc id="desc">28,033 contributions in total. Current streak 1301 days; longest streak 1301 days (Jun 1, 2023 – Dec 22, 2026); best day 744 on Nov 30, 2026. Contributions by month, Dec 2025 – Nov 2026: Dec 444, Jan 451, Feb 783, Mar 490, Apr 334, May 606, Jun 988, Jul 556, Aug 1,813, Sep 1,799, Oct 3,552, Nov 4,139. Daily average by weekday: Mon 66, Tue 31, Wed 32, Thu 37, Fri 54, Sat 38, Sun 47.</desc>
 <style>
 text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
 .heading { font-size: 14px; font-weight: 600; fill: #1f2328; }
@@ -25,16 +25,16 @@ text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", 
 <text class="heading" x="40" y="27">Contribution rhythm</text>
 <text class="label" x="824" y="27" text-anchor="end">Updated Dec 22, 2026</text>
 <text class="label" x="24.0" y="84">Total contributions</text>
-<text class="value" x="24.0" y="116">27,757</text>
+<text class="value" x="24.0" y="116">28,033</text>
 <text class="note" x="24.0" y="136">Since Apr 2018</text>
 <path class="grid" d="M205.5 72V140"/>
 <text class="label" x="222.0" y="84">Current streak</text>
-<text class="value" x="222.0" y="116">1,300<tspan class="unit" dx="5">days</tspan></text>
+<text class="value" x="222.0" y="116">1,301<tspan class="unit" dx="5">days</tspan></text>
 <text class="note" x="222.0" y="136">Since Jun 1, 2023</text>
 <path class="grid" d="M403.5 72V140"/>
 <text class="label" x="420.0" y="84">Longest streak</text>
-<text class="value" x="420.0" y="116">1,300<tspan class="unit" dx="5">days</tspan></text>
-<text class="note" x="420.0" y="136">Jun 1, 2023 – Dec 21, 2026</text>
+<text class="value" x="420.0" y="116">1,301<tspan class="unit" dx="5">days</tspan></text>
+<text class="note" x="420.0" y="136">Jun 1, 2023 – Dec 22, 2026</text>
 <path class="grid" d="M601.5 72V140"/>
 <text class="label" x="618.0" y="84">Best day</text>
 <text class="value" x="618.0" y="116">744<tspan class="unit" dx="5">contributions</tspan></text>
